@@ -36,7 +36,9 @@ N/A
 
 # Overview
 
-In this journey we show you how to use Watson Natural Language Understanding, Python NLTK and IBM Data Science Experience to correlate text content across documents. A configuration json document containing the rules for co-referencing and relation building is taken as input by IBM Data Science Experience. The configuration json document can be modified to obtain better correlation between text content across documents. 
+In this journey we show you how to use Watson Natural Language Understanding, Python NLTK and IBM Data Science Experience to correlate text content across two text documents. The correlation is driven by an input configuration 
+json that contains the rules and grammar for building relationship. The configuration json document can be modified 
+to obtain better correlation between text content across documents. 
 
 When the reader has completed this journey, they will understand how to:
 
@@ -51,11 +53,11 @@ When the reader has completed this journey, they will understand how to:
 
 ![](https://github.com/IBM/watson-document-co-relation/blob/master/doc/source/images/architecture.png)
 
-* The documents that require analysis are stored in Bluemix Object Storage. 
-* The python code retrieves the document content from Object storage and also the configuration json. 
+* The documents of interest are stored in Bluemix Object Storage. 
+* The python code retrieves the document content from Object storage and also the input configuration json. 
 * The content from documents are sent to the Watson NLU and a response is obtained.
 * Python NLTK module is used to parse the documents and generate keywords, POS tags, and chunks, based on tag patterns.
-* Python code reads the json configuration file. The code uses the output from Watson NLU and Python NLTK module to build a graph of entities with attributes, and its relation with other entities. 
+* Python code uses the output from Watson NLU and Python NLTK module to build a graph of entities with attributes, and its relation with other entities based on the input configuration json. 
 
 # Included components
 
@@ -73,11 +75,13 @@ When the reader has completed this journey, they will understand how to:
 
 # Blog
 
-The challenge faced by businesses is the increase in the amount of unstructured data. This data could be from documents, websites, social media, E-mails and various other sources. It is becoming increasingly important to analyze the content and derive insights from them to help make informed business decisions and strategy. 
+A challenge faced by businesses in the current scenario is the increase in the amount of unstructured data. This 
+data could be from documents, websites, social media, E-mails and various other sources. It is becoming increasingly important to analyze the content and derive insights from them to help make informed business decisions and devise business strategy. 
 
 Text analytics involves getting insights from text content in documents, books, social media and various other sources. A common requirement is to find the correlation of text content across sources to get a comprehensive picture.
 
-This journey demonstrates how Watson Natural Language Understanding(NLU) text classification output and Python NLTK module can be used to achieve correlation of content across documents using the rules and grammar specified in the input configuration file. As part of the journey code, the rules and grammar for co-referencing and relation determination is available in the configuration file.  The configuration file is extensible enabling us to add more rules and grammar with generic processing logic.
+This journey demonstrates how Watson Natural Language Understanding(NLU) text classification output and Python NLTK module can be used to achieve correlation of content across documents using configurable rules and grammar that can
+drive the correlation. As part of the journey code, the rules and grammar for relation determination is available in the configuration file. The configuration file is extensible enabling us to add more rules and grammar with generic processing logic to get better correlation results.
 View the entire [Correlation of text content across documents with IBM Watson Natural Understanding, Python NLTK and IBM Data Science experience] (https://github.com/IBM/watson-document-co-relation) Journey, including demos, code, and more!
 
 # Links
