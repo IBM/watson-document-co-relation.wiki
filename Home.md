@@ -16,7 +16,7 @@ Cognitive
 
 # Introduction
 
-Text analytics involves getting insights from text content in documents, books, social media etc. A common requirement is to find the correlation of text content across documents to get a comprehensive picture. This journey uses Watson Natural Language Understanding, Python NLTK and Data Science Experience to build a graph of entities with attributes and its relationship with other entities, enabling the correlation of text content across documents.
+Text analytics involves getting insights from text content in documents, books, social media and various other sources. A common requirement is to find the correlation of text content across sources to get a comprehensive picture. This journey uses Watson Natural Language Understanding, Python NLTK and Data Science Experience to build a graph of entities with attributes and its relationship with other entities, enabling the correlation of text content across various sources.
 
 # Author
 
@@ -72,13 +72,13 @@ When the reader has completed this journey, they will understand how to:
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-The challenge faces by businesses is the increase in the amount of unstructured data. This data could be from social media, E-mails
-Text analytics applies analytics tools to get insights from text content in documents, books, social media etc. It is important to correlate content across documents to get a comprehensive picture. 
 
-This journey demonstrates how Python NLTK module, Watson Natural Language Understanding(NLU) text classification output can be used to achieve correlation of content across documents using configuration files. The IBM Data Science Experience environment with the Python NLTK toolkit has been used to process the configuration file and augment the response from Watson NLU. 
+The challenge faced by businesses is the increase in the amount of unstructured data. This data could be from documents, websites, social media, E-mails and various other sources. It is becoming increasingly important to analyze the content and derive insights from them to help make informed business decisions and strategy. 
 
-As part of the journey code, the classification rules based on keyword tagging and regular expression tagging is available in the configuration file.  The configuration file is extensible enabling us  to add more domain specific classification rules with generic processing logic.
-View the entire [Augmented Classification of text with Watson Natural Language Understanding and IBM Data Science experience] (https://github.com/IBM/watson-document-classifier) Journey, including demos, code, and more!
+Text analytics involves getting insights from text content in documents, books, social media and various other sources. A common requirement is to find the correlation of text content across sources to get a comprehensive picture.
+
+This journey demonstrates how Watson Natural Language Understanding(NLU) text classification output and Python NLTK module can be used to achieve correlation of content across documents using the rules and grammar specified in the input configuration file. As part of the journey code, the rules and grammar for co-referencing and relation determination is available in the configuration file.  The configuration file is extensible enabling us to add more rules and grammar with generic processing logic.
+View the entire [Correlation of text content across documents with IBM Watson Natural Understanding, Python NLTK and IBM Data Science experience] (https://github.com/IBM/watson-document-co-relation) Journey, including demos, code, and more!
 
 # Links
 * [NLTK](http://www.nltk.org/): NLTK is a leading platform for building Python programs to work with human language data.
