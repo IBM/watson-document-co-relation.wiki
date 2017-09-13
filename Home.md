@@ -55,7 +55,7 @@ When the reader has completed this journey, they will understand how to:
 * The python code retrieves the document content from Object storage and also the configuration json. 
 * The content from documents are sent to the Watson NLU and a response is obtained.
 * Python NLTK module is used to parse the documents and generate keywords, POS tags, and chunks, based on tag patterns.
-* Python code reads the json configuration file and based on the output from Watson NLU and Python NLTK module builds a graph of entities with attributes and its relation with other entities. This graph shows the correlation of content across documents.
+* Python code reads the json configuration file, and with the output from Watson NLU and Python NLTK module builds a graph of entities with attributes and its relation with other entities. This graph shows the correlation of content across documents.
 
 # Included components
 
@@ -72,7 +72,7 @@ When the reader has completed this journey, they will understand how to:
 * [Analytics](https://developer.ibm.com/code/technologies/analytics/): Analytics delivers the value of data for the enterprise.
 
 # Blog
-Text analytics applies analytics tools to get insights from text content in documents, books, social media etc. A common requirement is to find the correlation of text content across documents to get a comprehensive picture.
+Text analytics applies analytics tools to get insights from text content in documents, books, social media etc. It is important to correlate content across documents to get a comprehensive picture. 
 
 This journey demonstrates how Python NLTK module, Watson Natural Language Understanding(NLU) text classification output can be used to achieve correlation of content across documents using configuration files. The IBM Data Science Experience environment with the Python NLTK toolkit has been used to process the configuration file and augment the response from Watson NLU. 
 
