@@ -78,7 +78,7 @@ When the reader has completed this journey, they will understand how to:
 A challenge faced by businesses in the current scenario is the increase in the amount of unstructured data. This 
 data could be from documents, websites, social media, E-mails and various other sources. It is becoming increasingly important to analyze the content and derive insights from them to help make informed business decisions and devise business strategy. 
 
-Text analytics involves getting insights from text content in documents, books, social media and various other sources. A common requirement is to find the correlation of text content across sources to get a comprehensive picture.
+Text analytics involves getting insights from text content. A common requirement is to find the correlation of text content across sources to get a comprehensive picture.
 
 This journey demonstrates how Watson Natural Language Understanding(NLU) text classification output and Python NLTK module can be used to achieve correlation of content across documents using configurable rules and grammar that can
 drive the correlation. As part of the journey code, the rules and grammar for relation determination is available in the configuration file. The configuration file is extensible enabling us to add more rules and grammar with generic processing logic to get better correlation results.
