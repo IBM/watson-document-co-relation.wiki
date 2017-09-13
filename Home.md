@@ -81,7 +81,9 @@ data could be from documents, websites, social media, E-mails and various other 
 Text analytics involves getting insights from text content. A common requirement is to find the correlation of text content across sources to get a comprehensive picture.
 
 This journey demonstrates how Watson Natural Language Understanding(NLU) text classification output and Python NLTK module can be used to achieve correlation of content across documents using configurable rules and grammar that can
-drive the correlation. As part of the journey code, the rules and grammar for relation determination is available in the configuration file. The configuration file is extensible enabling us to add more rules and grammar with generic processing logic to get better correlation results.
+drive the correlation. 
+As part of the journey code, the rules and grammar for relation determination is available in the configuration file. The configuration file is extensible enabling us to add more rules and grammar with generic processing logic to get better correlation results.
+
 View the entire [Correlation of text content across documents with IBM Watson Natural Understanding, Python NLTK and IBM Data Science experience] (https://github.com/IBM/watson-document-co-relation) Journey, including demos, code, and more!
 
 # Links
