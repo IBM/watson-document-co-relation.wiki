@@ -36,9 +36,7 @@ N/A
 
 # Overview
 
-In this journey we show you how to use Watson Natural Language Understanding, Python NLTK and IBM Data Science Experience to correlate text content across two text documents. The correlation is driven by an input configuration 
-json that contains the rules and grammar for building relationship. The configuration json document can be modified 
-to obtain better correlation between text content across documents. 
+In this developer journey we will use Jupyter notebooks in IBM Data Science experience(DSX) to correlate text content across documents with Python NLTK toolkit and IBM Watson Natural Language Understanding. The correlation is driven by an input configuration json that contains the rules and grammar for building relationship. The configuration json document can be modified to obtain better correlation between text content across documents.
 
 When the reader has completed this journey, they will understand how to:
 
