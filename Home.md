@@ -57,7 +57,7 @@ When the reader has completed this journey, they will understand how to:
 4. First the content from documents is sent to the Watson Natural Language Understanding(NLU) and a response is obtained.
 5. Next the input configuration json to drive the correlation is retrieved from Object Storage. The Python NLTK module is used to generate keywords, POS tags, chunks, based on tag patterns specified in the confirguration file.
 6. IBM Data Science Experience is powered by spark.
-7. The output from Watson NLU and Python NLTK module is used to build a graph of entities with attributes, and its relation with other entities based on the input configuration json. The output entities and relationships are stored back into Object Storage.
+7. A graph of entities (with attributes) and inter relationships between them is built using the combined output from Watson NLU and Python NLTK. The input configuration drives the correlation algorithm. The output graph with the entities and relationships are stored back into Object Storage.
 
 # Included components
 
