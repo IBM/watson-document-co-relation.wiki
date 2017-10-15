@@ -52,12 +52,12 @@ When the reader has completed this journey, they will understand how to:
 ![](https://github.com/IBM/watson-document-co-relation/blob/master/doc/source/images/architecture.png)
 
 1. The documents of interest are stored in Bluemix Object Storage. 
-2. The stored document content is in text format.
+2. The stored document content is in text format and is retrieved by the Jupyter Notebook for processing.
 3. The Jupyter notebook hosted on IBM Data Science Experience(DSX) has all the processing logic for correlation of text content from the documents.
 4. First the content from documents is sent to the Watson Natural Language Understanding(NLU) and a response is obtained.
 5. Next the input configuration json to drive the correlation is retrieved from Object Storage. The Python NLTK module is used to generate keywords, POS tags, chunks, based on tag patterns specified in the confirguration file.
 6. IBM Data Science Experience is powered by spark.
-7. The output from Watson NLU and Python NLTK module is used to build a graph of entities with attributes, and its relation with other entities based on the input configuration json. The output is stored back into Object Storage.
+7. The output from Watson NLU and Python NLTK module is used to build a graph of entities with attributes, and its relation with other entities based on the input configuration json. The output entities and relationships are stored back into Object Storage.
 
 # Included components
 
